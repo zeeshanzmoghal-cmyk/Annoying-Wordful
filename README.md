@@ -1,6 +1,6 @@
-DISCLAIMER: The .exe file in the link below is currently Windows only and is 100% safe on other computers, as this was thoroughly tested before publishing.
+*DISCLAIMER: The .exe file in the link below is currently Windows only and is 100% safe on other computers, as this was thoroughly tested before publishing.*
 
-Project/App Name: Annoying Wordful
+# Annoying Wordful
 
 This is a word game designed to be similar to Infinite Wordle, but it is also designed to annoy you. Only gives you 1 hint, taunts you for wrong answers, challenges you for correct answers, and laughs at you for losing streaks, but with an 80% chance of getting easy words.
 
